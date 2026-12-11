@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-electrochemical-cells",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Electrochemical cells: standard potentials, the cell emf, the shorthand notation and which metal corrodes, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
